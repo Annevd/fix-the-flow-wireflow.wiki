@@ -1,1 +1,1 @@
-bhjjh
+Ik heb met een tweedejaars mijn wireflow besproken. Zij zei dat het duidelijk was getekend. Iets wat ik nog zou kunnen toevoegen is een extra wireframe voor een hover op de buttons in de popup. Deze heb ik verwerkt en toegevoegd aan de Ontwerpen pagina bij 2.1.
